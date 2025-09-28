@@ -1,0 +1,17 @@
+embedding_provider: "sentence_transformers"
+embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+
+vector_store: "chroma"
+chroma_path: "storage/chroma"
+
+chunker: "sentence"
+chunk_size: 600
+chunk_overlap: 80
+
+retrieval:
+  top_k: 5
+  strategy: "topk"   # or "mmr"
+
+llm:
+  provider: "gemini"
+  model: "gemini-1.5-flash"

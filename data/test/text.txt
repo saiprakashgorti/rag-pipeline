@@ -1,0 +1,5 @@
+this is a test file
+with  some extra     spaces
+with weird! punctuations...
+
+some spaces     left above)()
